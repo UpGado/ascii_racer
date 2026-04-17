@@ -9,7 +9,7 @@ setuptools.setup(
     python_requires='>=3.6.0',
     author='Ahmed Gado',
     author_email='ahmedehabg@gmail.com',
-    description='A racing game that runs in terminal poorly',
+    description='A racing game that runs in terminal',
     long_description=long_description,
     long_description_content_type="text/markdown",
     url='https://github.com/UpGado/ascii_racer',
